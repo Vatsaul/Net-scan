@@ -35,7 +35,7 @@ NetScan/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/NetScan.git
+git clone https://github.com/Vatsaul/Net-scan.git
 cd NetScan
 ```
 
